@@ -14,7 +14,7 @@ Analysis done
 -	Built an interactive Excel dashboard to visualize the business performance and gain insights
 
 Results (Insights)
--	Rs. 1.5 Cr of transactions happened in the first week possibly due to salaries being credited at that time for many people.
+-	Most of the transactions i.e. Rs. 10.13 Cr happened in the first week possibly due to salaries being credited at that time for many people.
 -	PhonePe App had the most transactions of over 242K
 -	91% of the total transactions have been successful in the current month
 -	Over Rs. 18 Cr of transactions were of P2M type. 
